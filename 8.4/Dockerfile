@@ -1,4 +1,4 @@
-FROM magento/magento-cloud-docker-php:8.4-cli-1.4.10
+FROM magento/magento-cloud-docker-php:8.4-cli-1.4.11
 
 ENV MAGENTO_ROOT=/var/www/html
 

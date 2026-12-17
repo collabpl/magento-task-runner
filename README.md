@@ -12,9 +12,9 @@ Available on:
 
 | Tag | PHP | Base image |
 |-----|-----|-----------|
-| `8.3` | 8.3 | `magento/magento-cloud-docker-php:8.3-cli-1.4.7` |
-| `8.4` | 8.4 | `magento/magento-cloud-docker-php:8.4-cli-1.4.7` |
-| `8.5` | 8.5 | `magento/magento-cloud-docker-php:8.5-cli-1.4.7` |
+| `8.3` | 8.3 | `magento/magento-cloud-docker-php:8.3-cli-1.4.11` |
+| `8.4` | 8.4 | `magento/magento-cloud-docker-php:8.4-cli-1.4.11` |
+| `8.5` | 8.5 | `magento/magento-cloud-docker-php:8.5-cli-1.4.11` |
 
 ## What's included
 
